@@ -1,0 +1,5 @@
+/* App.css is preserved but emptied to avoid layout interference from default Vite styles */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

@@ -1,0 +1,161 @@
+.timeline-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+}
+
+.patient-condition {
+    color: #718096;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.timeline {
+    position: relative;
+    border-left: 4px solid #4299e1;
+    margin-left: 1rem;
+    padding-left: 2rem;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -2.7rem;
+    /* Adjust based on padding/border */
+    top: 0.25rem;
+    height: 1.5rem;
+    width: 1.5rem;
+    background-color: #4299e1;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.timeline-content {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.event-type {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2b6cb0;
+    margin: 0;
+}
+
+.event-date {
+    font-size: 0.875rem;
+    color: #a0aec0;
+}
+
+.event-notes {
+    color: #4a5568;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.event-detail {
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+.event-detail.prescription {
+    background-color: #ebf8ff;
+    color: #2c5282;
+}
+
+.event-detail.result {
+    background-color: #f0fff4;
+    color: #276749;
+}
+
+.conflict-btn {
+    background-color: #e53e3e;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    transition: background-color 0.2s;
+}
+
+.conflict-btn:hover {
+    background-color: #c53030;
+}
+
+.conflict-btn:disabled {
+    background-color: #feb2b2;
+    cursor: not-allowed;
+}
+
+.analysis-result {
+    background-color: #fff5f5;
+    border: 1px solid #fc8181;
+    color: #c53030;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.analysis-result h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.simplify-btn {
+    background: none;
+    border: 1px solid #cbd5e0;
+    border-radius: 999px;
+    padding: 0.2rem 0.5rem;
+    margin-left: 0.5rem;
+    font-size: 0.75rem;
+    color: #4a5568;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.simplify-btn:hover {
+    background-color: #edf2f7;
+    border-color: #a0aec0;
+}
+
+.simplified-note {
+    background-color: #fffaf0;
+    border-left: 3px solid #ed8936;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #744210;
+}

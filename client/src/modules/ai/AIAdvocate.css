@@ -1,0 +1,49 @@
+.advocate-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    background-color: #f7fafc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.advocate-header {
+    background-color: #38a169;
+    color: white;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+.advocate-messages {
+    height: 350px;
+    overflow-y: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.advocate-bubble {
+    max-width: 80%;
+    padding: 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.advocate-bubble.ai {
+    align-self: flex-start;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    color: #2d3748;
+    border-bottom-left-radius: 0;
+}
+
+.advocate-bubble.user {
+    align-self: flex-end;
+    background-color: #38a169;
+    color: white;
+    border-bottom-right-radius: 0;
+}
